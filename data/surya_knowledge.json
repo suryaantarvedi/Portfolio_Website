@@ -1,0 +1,80 @@
+[
+  {
+    "id": "about_me",
+    "topic": "About me",
+    "text": "My name is Surya. I'm from Bhimavaram and currently live in Hyderabad. I completed my B.Tech in 2025. I'm highly motivated, strong in Python and Generative AI, and I enjoy learning new technologies, building chatbots and creating AI agents.",
+    "source": "Surya's notes"
+  },
+  {
+    "id": "skills",
+    "topic": "Skills",
+    "text": "My skills are Python, JavaScript and FastAPI. In Generative AI, I know LLMs, RAG, prompt engineering, embeddings, LangChain and LangGraph. I also have good knowledge of machine learning and deep learning (TensorFlow, CNNs), and data analytics (SQL, Power BI, Excel).",
+    "source": "resume"
+  },
+  {
+    "id": "current",
+    "topic": "What I'm learning now",
+    "text": "Currently I'm learning MCP (Model Context Protocol). I have worked on LangChain, LangGraph, FastAPI and RAG techniques.",
+    "source": "Surya's notes"
+  },
+  {
+    "id": "internship",
+    "topic": "Internship and experience",
+    "text": "I did a Generative AI internship at Blackbuck Engineers. During the internship I built a resume analyzer project.",
+    "source": "resume"
+  },
+  {
+    "id": "roles",
+    "topic": "Roles I'm looking for",
+    "text": "I'm mostly looking for AI Engineer roles, since that's where my skills are strongest. I also have good knowledge for AI/ML, Data Analyst and Data Engineering roles.",
+    "source": "Surya's notes"
+  },
+  {
+    "id": "gap",
+    "topic": "Gap after graduation",
+    "text": "After graduating in 2025, I joined a Data Analytics training program in Hyderabad to improve my technical and communication skills. I attended several walk-in interviews and applied for jobs but didn't get an opportunity then. So I revisited my earlier AI projects and notes, restarted my learning in Generative AI, and built stronger projects.",
+    "source": "Surya's notes"
+  },
+  {
+    "id": "strengths_weaknesses",
+    "topic": "Strengths and weaknesses",
+    "text": "My strength is consistency: I keep learning new things and apply them in practice, and I take ownership of my work. One weakness I'm working on is spending extra time trying to make things perfect, so I'm learning to manage my time and finish tasks efficiently.",
+    "source": "Surya's notes"
+  },
+  {
+    "id": "education",
+    "topic": "Education",
+    "text": "I completed my B.Tech in Computer Science & Business Systems at SRKR Engineering College, Bhimavaram, and passed out in 2025.",
+    "source": "resume"
+  },
+  {
+    "id": "projects",
+    "topic": "Projects",
+    "text": "My two main GenAI projects: (1) a Multimodal RAG chatbot that answers questions from PDF and DOCX files with text, tables, images and charts, using LangChain, Pinecone and Hugging Face embeddings; (2) an Agentic RAG enterprise IT-support system built with LangGraph, Pinecone, Gemini and FastAPI.",
+    "source": "resume"
+  },
+  {
+    "id": "why_ai",
+    "topic": "Why I chose AI",
+    "text": "I wanted to understand how AI really works: how a user's query is processed in the backend and how the model produces meaningful responses. That interest led me to start learning Generative AI and its related technologies.",
+    "source": "Surya's notes"
+  },
+  {
+    "id": "why_hire",
+    "topic": "Why hire me",
+    "text": "As a fresher, I have a strong foundation in Python and Generative AI, with hands-on experience in LangChain, LangGraph, RAG, vector databases and LLMs. I've applied these in a Multimodal RAG chatbot and an Agentic AI enterprise system, and I can contribute to real GenAI work while learning quickly.",
+    "source": "Surya's notes"
+  },
+  {
+    "id": "why_job",
+    "topic": "Why I'm looking for a job",
+    "text": "I'm looking for a job to start my professional career, gain practical experience, improve my technical skills and become financially independent.",
+    "source": "Surya's notes"
+  },
+  {
+    "id": "friends_journey",
+    "topic": "My friends",
+    "text": "These are my genuine friends from the Fraud institute. Reddy is a Hyderabad Bounty. Kappu is a good person who owns shops in Vizag. Yadav is associated with pharmaceutical and medical shops. Chowdary is the CEO of Origin. Pedha Kappu is a government employee.",
+    "source": "Surya's notes"
+  }
+]
