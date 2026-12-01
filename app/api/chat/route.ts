@@ -42,7 +42,10 @@ function fail(error: "OFFLINE" | "DAILY_LIMIT" | "BAD_QUERY", httpStatus: number
 
 export async function POST(req: Request) {
   const { PINECONE_API_KEY, GROQ_API_KEY } = process.env
-  if (!PINECONE_API_KEY || !GROQ_API_KEY) return fail("OFFLINE", 503)
+  if (!PINECONE_API_KEY || !GROQ_API_KEY) {
+    console.error("MISSING_ENV:", { hasPinecone: !!PINECONE_API_KEY, hasGroq: !!GROQ_API_KEY })
+    return fail("OFFLINE", 503)
+  }
 
   let query = ""
   try {
@@ -89,7 +92,10 @@ export async function POST(req: Request) {
       }),
     })
     if (groq.status === 429) return fail("DAILY_LIMIT", 429)
-    if (!groq.ok) return fail("OFFLINE", 503)
+    if (!groq.ok) {
+      console.error("GROQ_ERROR:", groq.status, await groq.text())
+      return fail("OFFLINE", 503)
+    }
 
     const data = await groq.json()
     const text: string = (data?.choices?.[0]?.message?.content ?? "").trim()
@@ -97,7 +103,8 @@ export async function POST(req: Request) {
     if (!text || text.includes(NO_ANSWER)) return NextResponse.json({ answer: null, source: null })
 
     return NextResponse.json({ answer: text, source: found[0].source })
-  } catch {
+  } catch (err) {
+    console.error("CHAT_ERROR (pinecone/groq):", err)
     return fail("OFFLINE", 503)
   }
 }
